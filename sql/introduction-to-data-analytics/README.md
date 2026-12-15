@@ -55,3 +55,10 @@ Example query to explore the products table:
 SELECT *
 FROM `bigquery-public-data.thelook_ecommerce.products`
 LIMIT 10;
+
+## 7. Key Takeaways
+- Data Analytics helps transform raw data into useful information.
+- Understanding the dataset is an important first step before analysis.
+- Rows represent records, while columns represent attributes.
+- Dimensions describe data, while measures represent values that can be measured.
+- SQL and BigQuery can be used to explore structured datasets.
