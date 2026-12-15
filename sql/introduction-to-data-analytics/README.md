@@ -48,11 +48,40 @@ Some tables used in the dataset:
 - `order_items`
 ## 6. First SQL Exploration
 
-Example query to explore the products table:
+### Exploring the Orders Table
+
+Retrieve all columns from the `orders` table:
+
 ```sql
 SELECT *
-FROM `bigquery-public-data.thelook_ecommerce.products`
+FROM `bigquery-public-data.thelook_ecommerce.orders`
 LIMIT 10;
+```
+
+Retrieve selected columns from the `orders` table:
+
+```sql
+SELECT
+    order_id,
+    user_id,
+    status,
+    num_of_item
+FROM `bigquery-public-data.thelook_ecommerce.orders`
+LIMIT 10;
+```
+
+### Exploring the Users Table
+
+Retrieve selected columns from the `users` table:
+
+```sql
+SELECT
+    id,
+    gender,
+    country,
+    created_at
+FROM `bigquery-public-data.thelook_ecommerce.users`
+LIMIT 25;
 ```
 
 ## 7. Key Takeaways
