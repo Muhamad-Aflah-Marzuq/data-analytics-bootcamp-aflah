@@ -1,4 +1,4 @@
-# Session 1 — Introduction to Data Analytics & Dataset
+# Session 1 - Introduction to Data Analytics & Dataset
 
 ## 1. Learning Objectives
 
