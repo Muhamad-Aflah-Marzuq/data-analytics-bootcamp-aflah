@@ -8,5 +8,5 @@ This section documents my SQL learning journey using Google BigQuery and the The
 - SQL Basic
 - SQL Aggregation
 - SQL Business Questions
-- SQL JOIN
 - CASE WHEN
+- SQL JOIN
